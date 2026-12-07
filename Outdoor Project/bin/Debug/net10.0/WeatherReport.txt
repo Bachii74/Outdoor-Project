@@ -1,0 +1,35 @@
+SMART OUTDOOR ACTIVITY PLANNER - RECOMMENDATION REPORT
+Generated: 12/2/2026 12:42 PM
+
+Location: Reno, Nevada
+Activity: Skiing
+Preferences:
+  Temperature range: 10 - 35 F
+  Max precipitation probability: 50%
+  Max wind speed: 30 mph
+
+Date      High / Low (F)  Rain (%)   Wind (mph)   Result
+------------------------------------------------------------------
+Dec 2     50 / 35         5          6            Not Recommended
+Dec 3     46 / 32         41         15           Not Recommended
+Dec 4     41 / 32         10         11           Not Recommended
+Dec 5     42 / 31         0          6            Not Recommended
+Dec 6     40 / 34         1          4            Acceptable
+Dec 7     40 / 32         3          7            Acceptable
+Dec 8     39 / 31         1          4            Acceptable
+
+Recommendation Summary
+Recommended: 0 days
+Acceptable: 3 days
+Not Recommended: 4 days
+
+Reasons for each day:
+Dec 2: Not Recommended - high temperature is well above your maximum.
+Dec 3: Not Recommended - high temperature is well above your maximum.
+Dec 4: Not Recommended - high temperature is well above your maximum.
+Dec 5: Not Recommended - high temperature is well above your maximum.
+Dec 6: Acceptable - temperature is slightly outside your preferred range.
+Dec 7: Acceptable - temperature is slightly outside your preferred range.
+Dec 8: Acceptable - temperature is slightly outside your preferred range.
+
+Weather data provider: Open-Meteo (https://open-meteo.com)
